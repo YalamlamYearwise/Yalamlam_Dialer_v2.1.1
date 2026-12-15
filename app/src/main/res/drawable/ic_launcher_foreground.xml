@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Vibrant emerald-mint green diagonal handset matching Image 8 -->
+    <path
+        android:pathData="M41.56,50.74 C44.73,56.96 49.84,62.07 56.06,65.24 L60.90,60.40 C61.50,59.80 62.38,59.60 63.15,59.87 C65.61,60.68 68.27,61.12 71.00,61.12 C72.21,61.12 73.20,62.11 73.20,63.32 L73.20,71.00 C73.20,72.21 72.21,73.20 71.00,73.20 C50.34,73.20 33.60,56.46 33.60,35.80 C33.60,34.59 34.59,33.60 35.80,33.60 L43.50,33.60 C44.71,33.60 45.70,34.59 45.70,35.80 C45.70,38.55 46.14,41.19 46.95,43.65 C47.20,44.42 47.02,45.28 46.40,45.90 L41.56,50.74 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="74"
+                android:endY="73"
+                android:startX="34"
+                android:startY="34"
+                android:type="linear">
+                <item android:color="#FF7BF37C" android:offset="0.0" />
+                <item android:color="#FF28D16B" android:offset="0.52" />
+                <item android:color="#FF0E9F58" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sculpted handset neck divider creases -->
+    <path
+        android:pathData="M33.2,41.5 L47.2,46.2 M59.5,59.6 L64.4,73.4"
+        android:strokeColor="#FF0B111E"
+        android:strokeLineCap="butt"
+        android:strokeWidth="1.65" />
+
+    <!-- Three green curved signal arcs -->
+    <path
+        android:pathData="M56.5,41.5 A7.0,7.0 0 0 1 63.5,48.5"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:endX="74" android:endY="49" android:startX="56" android:startY="31" android:type="linear">
+                <item android:color="#FF7BF37C" android:offset="0.0" />
+                <item android:color="#FF0E9F58" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:pathData="M56.5,36.3 A12.2,12.2 0 0 1 68.7,48.5"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:endX="74" android:endY="49" android:startX="56" android:startY="31" android:type="linear">
+                <item android:color="#FF7BF37C" android:offset="0.0" />
+                <item android:color="#FF0E9F58" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:pathData="M56.5,31.1 A17.4,17.4 0 0 1 73.9,48.5"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:endX="74" android:endY="49" android:startX="56" android:startY="31" android:type="linear">
+                <item android:color="#FF7BF37C" android:offset="0.0" />
+                <item android:color="#FF0E9F58" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Three crisp pure-white dots underneath the arcs matching Image 8 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M61.85,53.6 A1.65,1.65 0 1,0 65.15,53.6 A1.65,1.65 0 1,0 61.85,53.6 Z M67.05,53.6 A1.65,1.65 0 1,0 70.35,53.6 A1.65,1.65 0 1,0 67.05,53.6 Z M72.25,53.6 A1.65,1.65 0 1,0 75.55,53.6 A1.65,1.65 0 1,0 72.25,53.6 Z" />
+</vector>
